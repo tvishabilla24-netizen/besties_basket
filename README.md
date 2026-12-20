@@ -1,13 +1,6 @@
 # Besties Basket
-Updated gifting business website for Web Development Final Project.
+Open index.html or visit https://tvishabilla24-netizen.github.io/besties_basket/
 
-## Run locally
-Open index.html in a browser. No server or dependencies required.
+The catalogue has 32 items, 12 original photos and 20 AI illustrations. The last 18 products use individual tiles from gifts.png and jewellery.png. Product designs and prices are indicative. Confirm details with @_bestiesbasket.
 
-## Changes
-- Reused all 12 original photographs; corrected the original pic1 filename.
-- Added 2 illustrative AI-generated product mockups for the originally missing photos (keychain and hair clutcher).
-- Added indicative INR prices for all 14 products, within the original ₹100–₹500 range. Confirm actual prices and availability with the owner before ordering.
-- Added a responsive product grid, category filters, navigation, shopping bag, quantity controls, removal, subtotal, local storage, a copy-order summary function and Instagram inquiry link.
-- Retained the original surprise feature as a non-monetary random gift suggestion.
-- HTML, CSS and vanilla JavaScript; no backend or payment processing.
+HTML, CSS and vanilla JavaScript support search, category filters, a gift picker and a shopping bag stored in the browser. Copy the summary and paste it into Instagram to enquire. There is no automatic order submission or payment processing.
