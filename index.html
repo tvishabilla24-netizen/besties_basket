@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Besties Basket — cute, affordable gifts, mugs, jewellery boxes, hair accessories and more.">
+  <title>Besties Basket | Little gifts, big smiles</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="brand">Besties Basket<span>.</span></a>
+      <div class="nav-links">
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+        <a href="#surprise">Surprise</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="cart-button" id="open-cart" type="button" aria-label="Open shopping cart">Bag <span id="cart-count" aria-live="polite">0</span></button>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="kicker">Small gifts, thoughtful moments</p>
+          <h1>Little gifts.<br>Big smiles.</h1>
+          <p>Find adorable mugs, keepsake boxes, keychains and accessories to make someone feel special — without breaking the bank.</p>
+          <a class="primary-button" href="#products">Explore the collection <span aria-hidden="true">↓</span></a>
+          <p class="hero-note">Gifts from ₹100 to ₹500 · Orders via Instagram</p>
+        </div>
+        <div class="hero-photo">
+          <img src="pic2.jpeg" alt="Two pastel ceramic mugs with heart-shaped lids against a bright pink backdrop">
+          <span class="hero-caption">Made for gifting, sharing &amp; keeping.</span>
+        </div>
+      </div>
+    </section>
+    <section id="products" class="container section">
+      <div class="section-header">
+        <div><p class="kicker">The collection</p><h2>Find your next favourite</h2><p>Pick a little something for yourself or someone you love.</p></div>
+        <div class="filters" role="group" aria-label="Filter products">
+          <button data-category="all" class="filter active" type="button" aria-pressed="true">All</button>
+          <button data-category="mugs" class="filter" type="button" aria-pressed="false">Mugs</button>
+          <button data-category="boxes" class="filter" type="button" aria-pressed="false">Keepsakes</button>
+          <button data-category="accessories" class="filter" type="button" aria-pressed="false">Accessories</button>
+        </div>
+      </div>
+      <p class="pricing-note">Indicative prices in INR. Confirm availability, exact designs and final prices via Instagram before ordering.</p>
+      <div id="product-grid" class="product-grid"></div>
+      <noscript><p>Please enable JavaScript to view the catalog and use the shopping bag.</p></noscript>
+    </section>
+    <section id="about" class="about-section">
+      <div class="container about-inner">
+        <div>
+          <p class="kicker">About us</p><h2>Gifts with a little extra joy.</h2>
+          <p>Besties Basket is a small gifting business started by Tvisha Billa, offering cute and aesthetic items for everyday surprises and special occasions. From mugs and jewellery boxes to keychains and clutchers, our collection is designed to make gifting fun and affordable.</p>
+          <a href="https://instagram.com/_bestiesbasket" target="_blank" rel="noopener noreferrer" class="text-link">Get to know us on Instagram ↗</a>
+        </div>
+        <div class="feature-list">
+          <h3>Why choose us?</h3>
+          <p><strong>Thoughtful gifts</strong><br>Adorable products with personality.</p>
+          <p><strong>Affordable finds</strong><br>A collection designed around ₹100–₹500.</p>
+          <p><strong>Personal connection</strong><br>Connect with us directly on Instagram.</p>
+        </div>
+      </div>
+    </section>
+    <section id="surprise" class="container section">
+      <div class="surprise-panel">
+        <div><p class="kicker">The surprise game</p><h2>Not sure what to pick?</h2><p>Let the basket choose a fun gift suggestion for you.</p><p id="surprise-result" class="surprise-result" role="status"></p></div>
+        <button id="surprise-button" class="primary-button" type="button">Reveal a surprise ✨</button>
+      </div>
+    </section>
+    <section id="contact" class="contact-section">
+      <div class="container contact-inner">
+        <div><p class="kicker">Contact</p><h2>Let's make someone's day.</h2><p>Send us a message on Instagram to confirm your order, availability and delivery details.</p></div>
+        <a class="primary-button" href="https://instagram.com/_bestiesbasket" target="_blank" rel="noopener noreferrer">@_bestiesbasket ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="container footer"><span>© 2026 Besties Basket</span><a href="#home">Back to top ↑</a></footer>
+  <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-top"><h2 id="cart-title">Your bag</h2><button type="button" class="icon-button" id="close-cart" aria-label="Close shopping bag">×</button></div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-bottom">
+      <div class="cart-total"><span>Estimated subtotal</span><strong id="cart-total">₹0</strong></div>
+      <p>Confirm final prices and availability with Besties Basket on Instagram. No payment is collected on this website.</p>
+      <button id="copy-order" class="primary-button" type="button">Copy order summary</button>
+      <a class="secondary-button" href="https://instagram.com/_bestiesbasket" target="_blank" rel="noopener noreferrer">Open Instagram to send order ↗</a>
+      <p id="copy-status" role="status" class="feedback"></p>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
